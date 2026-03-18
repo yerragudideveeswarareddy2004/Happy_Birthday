@@ -1,0 +1,17 @@
+{
+  "name": "Happy Birthday Sujana",
+  "short_name": "For Sujana",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c0a1f",
+  "theme_color": "#0c0a1f",
+  "description": "A birthday surprise for Sujana Kasireddy.",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

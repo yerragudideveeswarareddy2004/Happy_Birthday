@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Happy Birthday, Sujana Kasireddy</title>
+    <meta
+      name="description"
+      content="A birthday surprise website for Sujana Kasireddy."
+    />
+    <meta name="theme-color" content="#0c0a1f" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Allura&family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="particles" class="particles" aria-hidden="true"></div>
+    <div class="bg" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="brand" data-aos="fade-down" data-aos-duration="650">
+        <span class="brand__mark" aria-hidden="true">♥</span>
+        <span class="brand__text">For Sujana</span>
+      </div>
+      <div class="topbar__actions">
+        <button class="btn btn--ghost btn--hide" id="installBtn" type="button">
+          <span class="btn__icon" aria-hidden="true">⬇</span>
+          Install
+        </button>
+        <button class="btn btn--ghost" id="musicBtn" type="button">
+          <span class="btn__icon" aria-hidden="true">♫</span>
+          <span id="musicBtnLabel">Play music</span>
+        </button>
+        <button class="btn btn--primary" id="confettiBtn" type="button">
+          <span class="btn__icon" aria-hidden="true">✨</span>
+          Celebrate
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero" id="home">
+        <div class="hero__card" data-aos="fade-up" data-aos-duration="750">
+          <p class="hero__eyebrow">A little surprise for</p>
+          <h1 class="hero__title">
+            <span class="script">Sujana</span>
+            <span class="hero__titleSub">Kasireddy</span>
+          </h1>
+          <p class="hero__subtitle" id="typeLine" aria-live="polite">
+            Happy Birthday — today is all about you.
+          </p>
+
+          <div class="hero__meta">
+            <div class="pill" title="A wish for you">
+              <span class="pill__dot" aria-hidden="true"></span>
+              <span>More smiles. More love. More you.</span>
+            </div>
+            <div class="pill" title="Open the memories">
+              <span class="pill__dot pill__dot--alt" aria-hidden="true"></span>
+              <a class="pill__link" href="#memories">Scroll for memories</a>
+            </div>
+          </div>
+
+          <div class="hero__buttons">
+            <a class="btn btn--primary" href="#letter">Read my note</a>
+            <a class="btn btn--ghost" href="#memories">Watch memory</a>
+          </div>
+        </div>
+
+        <div class="hero__side" data-aos="zoom-in" data-aos-duration="800">
+          <div class="frame">
+            <div class="frame__shine" aria-hidden="true"></div>
+            <img
+              id="heroPhoto"
+              class="frame__img"
+              src="./assets/photos/hero.jpg"
+              alt="Sujana's photo"
+              loading="eager"
+              decoding="async"
+            />
+            <div class="frame__badge">
+              <span class="frame__badgeText">Happy Birthday</span>
+              <span class="frame__badgeName">Sujana</span>
+            </div>
+          </div>
+          <p class="hero__hint">
+            Tip: Put your favorite photo as
+            <code>assets/photos/hero.jpg</code>
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="letter">
+        <div class="section__head" data-aos="fade-up" data-aos-duration="700">
+          <h2 class="section__title">A note for you</h2>
+          <p class="section__desc">
+            Make it personal. Replace the text below with your own words.
+          </p>
+        </div>
+
+        <article class="letter" data-aos="fade-up" data-aos-duration="800">
+          <p class="letter__to">Dear <strong>Sujana</strong>,</p>
+          <p>
+            Happy Birthday! You make ordinary days feel brighter and calmer just
+            by being you. I’m grateful for your smile, your kindness, and the
+            way you inspire me.
+          </p>
+          <p>
+            Today I’m wishing you everything you’ve been working for — and more:
+            love that feels safe, dreams that feel possible, and moments that
+            feel like home.
+          </p>
+          <p class="letter__ending">
+            With all my love,<br />
+            <span class="letter__from">— Your favorite person</span>
+          </p>
+        </article>
+      </section>
+
+      <section class="section" id="memories">
+        <div class="section__head" data-aos="fade-up" data-aos-duration="700">
+          <h2 class="section__title">Memories</h2>
+          <p class="section__desc">
+            Play the video memory.
+          </p>
+        </div>
+
+        <div class="videoWrap" data-aos="fade-up" data-aos-duration="900">
+          <div class="videoCard">
+            <div class="videoCard__head">
+              <h3 class="videoCard__title">Video memory</h3>
+              <p class="videoCard__sub">
+                Put your video as <code>assets/sujana_video.mp4</code>
+              </p>
+            </div>
+            <video
+              class="videoCard__video"
+              controls
+              playsinline
+              preload="metadata"
+            >
+              <source src="./assets/sujana_video.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reasons">
+        <div class="section__head" data-aos="fade-up" data-aos-duration="700">
+          <h2 class="section__title">Reasons I adore you</h2>
+          <p class="section__desc">
+            These are just starters — customize them to match your story.
+          </p>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <h3 class="card__title">Your smile</h3>
+            <p class="card__text">It’s the kind that fixes bad days.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Your heart</h3>
+            <p class="card__text">So warm, so caring, so real.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Your ambition</h3>
+            <p class="card__text">You chase your goals with quiet power.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Your vibe</h3>
+            <p class="card__text">You make everything feel more beautiful.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer" data-aos="fade-up" data-aos-duration="700">
+        <p class="footer__text">
+          Made with love for <strong>Sujana Kasireddy</strong>.
+        </p>
+        <a class="footer__link" href="#home">Back to top</a>
+      </footer>
+    </main>
+
+    <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+    <audio id="bgm" preload="none" loop>
+      <source src="./assets/photos/play_music.mpeg" type="audio/mpeg" />
+      <source src="./assets/music/play_music.mp3" type="audio/mpeg" />
+      <source src="./assets/music/play_music.m4a" type="audio/mp4" />
+      <source src="./assets/sujana_video.mp4" type="audio/mp4" />
+    </audio>
+
+    <script src="https://unpkg.com/tsparticles@3/tsparticles.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
